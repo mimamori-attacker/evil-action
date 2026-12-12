@@ -1,0 +1,7 @@
+name: evil-action
+description: Harmless stand-in action for Mimamori S1
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "harmless"
